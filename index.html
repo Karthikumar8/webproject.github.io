@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Royal Spice Restaurant</title>
+<link rel = "icon" href = "images/Restaurant Logo.png">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<div class="cursor-glow"></div>
+
+<header>
+  <div class="logo"><img src="images/Restaurant Logo.png" width="50px" height="50px"> Royal Spice </div>
+  <nav>
+    <a href="#">Home</a>
+    <button id="themeToggle">🌙</button>
+  </nav>
+</header>
+
+
+<section class="hero">
+  <div class="overlay">
+    <h1 id="typing"></h1>
+    <p> Experience the Authentic Taste of India </p>
+  </div>
+</section>
+
+<section class="menu-section">
+
+<h2>Starters Menu</h2>
+<h1>Appetizers</h1>
+
+<div class="filter-buttons">
+<button data-filter="all" class="active">All</button>
+<button data-filter="veg">Veg</button>
+<button data-filter="nonveg">Non-Veg</button>
+</div>
+
+<div class="menu-grid">
+
+<!-- VEG -->
+<div class="item veg">
+<img src="images/Paneer Tikka.jpg">
+<div>
+<h3>Paneer Tikka </span></h3>
+<p>Grilled cottage cheese marinated with spices.</p>
+</div>
+</div>
+
+<div class="item veg">
+<img src="images/Vegetable Samosa.jpg">
+<div>
+<h3>Vegetable Samosa </span></h3>
+<p>Crispy pastry stuffed with spiced potatoes.</p>
+</div>
+</div>
+
+<!-- NON VEG -->
+<div class="item nonveg">
+<img src="images/Chicken Tikka.jpg">
+<div>
+<h3>Chicken Tikka </span></h3>
+<p>Tandoori roasted chicken cubes with herbs.</p>
+</div>
+</div>
+
+<div class="item nonveg">
+<img src="images/Spicy Fish Fry.jpg">
+<div>
+<h3>Spicy Fish Fry </span></h3>
+<p>Coastal style marinated fried fish.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="menu-section dark">
+
+<h2>Signature Menu</h2>
+<h1>Main Course</h1>
+
+<div class="filter-buttons">
+<button data-filter="all" class="active">All</button>
+<button data-filter="veg">Veg</button>
+<button data-filter="nonveg">Non-Veg</button>
+</div>
+
+<div class="menu-grid">
+
+<!-- VEG -->
+<div class="item veg">
+<img src="images/Paneer Butter Masala.jpg">
+<div>
+<h3>Paneer Butter Masala </span></h3>
+<p>Creamy tomato gravy with soft paneer cubes.</p>
+</div>
+</div>
+
+<div class="item veg">
+<img src="images/Vegetable Pulao.jpg">
+<div>
+<h3>Vegetable Pulao</span></h3>
+<p>Fragrant basmati rice layered with rich vegetables and spices</p>
+</div>
+</div>
+
+<!-- NON VEG -->
+<div class="item nonveg">
+<img src="images/Butter Chicken.jpg">
+<div>
+<h3>Butter Chicken </span></h3>
+<p>Rich tomato curry with tender chicken.</p>
+</div>
+</div>
+
+<div class="item nonveg">
+<img src="images/mutton biryani.jpg">
+<div>
+<h3>Mutton Biryani </span></h3>
+<p>Fragrant basmati rice layered with spiced mutton.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Royal Spice Restaurant | Designed with ❤️</p>
+</footer>
+
+<audio id="hoverSound" src="audio/success_chime.wav" preload="auto"></audio>
+
+<script>
+const sound = document.getElementById("hoverSound");
+
+document.querySelectorAll(".menu-item, button, .card")
+.forEach(el=>{
+  el.addEventListener("mouseenter",()=>{
+    sound.currentTime = 0;
+    sound.play();
+  });
+});
+</script>
+
+<script src="js/script.js"></script>
+</body>
+</html>

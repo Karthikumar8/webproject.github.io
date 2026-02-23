@@ -1,0 +1,141 @@
+body{
+  margin:0;
+  font-family:Poppins, sans-serif;
+  background:#0f1115;
+  color:white;
+}
+
+/* NAVBAR */
+header{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 60px;
+  background:#0b0d11;
+}
+
+.logo{ color:#efab23; font-size:24px; }
+
+nav a{
+  color:#ccc;
+  margin:0 15px;
+  text-decoration:none;
+}
+
+.hero{
+  height:100vh;
+  background:
+  linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.75)),
+  url("../images/Hero\ Image.jpg");
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  animation:zoomHero 18s ease-in-out infinite alternate;
+}
+
+/* slow luxury zoom */
+@keyframes zoomHero{
+  from{ background-size:100%; }
+  to{ background-size:115%; }
+}
+
+.hero h1{
+  font-size:60px;
+  color:#efab23;
+  margin-bottom:10px;
+}
+
+.hero p{
+  font-size:22px;
+  color:#ddd;
+}
+
+/* MENU */
+.menu-section{
+  padding:80px 10%;
+  text-align:center;
+}
+
+.menu-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+
+.item{
+  display:flex;
+  gap:15px;
+  background:#161a21;
+  padding:20px;
+  border-radius:40px;
+  transition:.4s;
+}
+
+.item img{
+  width:150px;
+  height:150px;
+  border-radius:100%;
+}
+
+/* FILTER BUTTON */
+.filter-buttons button{
+  padding:10px 22px;
+  margin:10px;
+  border:none;
+  border-radius:25px;
+  background:#1a1f27;
+  color:#ccc;
+  cursor:pointer;
+}
+
+.filter-buttons .active{
+  background:#eda71c;
+  color:#000;
+}
+
+/* CURSOR GLOW */
+.cursor-glow{
+  position:fixed;
+  width:20px;
+  height:20px;
+  border-radius:50%;
+  pointer-events:none;
+  background:radial-gradient(circle, #f0a206, transparent);
+}
+
+/* LIGHT THEME (DEFAULT) */
+body{
+  background:#c9c6c6;
+  color:#f0a206;
+  transition:0.3s;
+}
+
+/* DARK THEME */
+body.dark-theme{
+  background:#111;
+  color:#f5f5f5;
+}
+
+/* header color */
+body.dark-theme header{
+  background:#000;
+}
+
+/* cards/menu items */
+body.dark-theme .item{
+  background:#1c1c1c;
+  box-shadow:0 0 10px rgba(237, 219, 219, 0.518);
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  background:#0b0d11;
+  color:#777;
+  font-size:14px;
+}
